@@ -1,4 +1,4 @@
-# usf-core
+# USF Core
 
 A Nintendo 64 music player core in portable C: it plays USF files (`.usf`, `.miniusf` with
 their `.usflib`) by running the game's own sound program on an emulated console and handing
