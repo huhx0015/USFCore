@@ -1,0 +1,7 @@
+* text=auto
+# Scripts keep their line endings whatever the platform.
+*.sh text eol=lf
+# The example songs are not text.
+*.usf binary
+*.miniusf binary
+*.usflib binary
