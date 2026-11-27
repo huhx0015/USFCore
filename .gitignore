@@ -50,3 +50,9 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# What builds leave behind.
+build/
+# The mark of RetroTunes' export script: it says the tree was made by it, and is no part of
+# what is published.
+.usf-core-export

@@ -1,6 +1,6 @@
 # Third-party notices
 
-What usf-core is built with that is not its own, and on what terms. The library's own code
+What USF Core is built with that is not its own, and on what terms. The library's own code
 (`include/`, `src/`, `tools/`, the build files) is under the MIT License: see `LICENSE`.
 
 ## The RSP interpreter (the console's sound processor)
@@ -17,7 +17,7 @@ What usf-core is built with that is not its own, and on what terms. The library'
   > and neighboring rights to this software to the public domain worldwide. This software is
   > distributed without any warranty.
 
-- **Used as published.** None of its files is changed. What a build of usf-core takes from it:
+- **Used as published.** None of its files is changed. What a build of USF Core takes from it:
 
   | Built | `su.c`, `vu/vu.c`, `vu/add.c`, `vu/divide.c`, `vu/logical.c`, `vu/multiply.c`, `vu/select.c` |
   |---|---|
@@ -34,7 +34,7 @@ What usf-core is built with that is not its own, and on what terms. The library'
 - **`osal_dynamiclib.h`, `osal_dynamiclib_unix.c`, `osal_dynamiclib_win32.c`**, from
   Mupen64Plus-core, Copyright (C) 2009 Richard Goedeken, under the **GNU General Public
   License, version 2 or later**. They are for loading the interpreter as an emulator's
-  plug-in. usf-core does not compile, link or include them, and nothing built from this
+  plug-in. USF Core does not compile, link or include them, and nothing built from this
   project contains any of their code. Do not add them to a build.
 
 ## sse2neon (optional, ARM NEON builds only)

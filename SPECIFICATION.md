@@ -1,4 +1,4 @@
-# usf-core: technical specification
+# USF Core: technical specification
 
 What the library is, what it emulates and how, what it does that a console does not, and how it
 was checked. It describes the source as it is; where the two disagree, the source is right and

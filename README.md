@@ -11,8 +11,8 @@ RetroTunes and has nothing of the app in it, so it is published here on its own.
 - About 1,800 lines of C in four files, plus the console's sound processor (below).
 - One header, twelve functions: open a song, render it, keep and restore states.
 - No dependencies but the C library. Nothing is drawn, no file is read, no thread is started.
-- The same samples on every platform it has been built for: 64-bit ARM, x86-64 and
-  WebAssembly, with or without vector instructions.
+- The same samples wherever they have been compared: 64-bit ARM and WebAssembly, with or
+  without vector instructions. It builds for x86-64 too.
 - No boot ROM, BIOS or other console file is needed: a USF file is the console as it stood
   while the game played its music.
 
